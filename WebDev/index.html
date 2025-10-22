@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> To - Do LIst </title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">To - Do List </div>
+            <div class="theme-switcher">
+                <span>☀️</span>
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle">
+                    <span class="slider round"></span>
+                </label>
+                <span>🌙</span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1><span id="typing-effect"></span></h1>
+            <p>Sebuah Web yang berguna untuk mengingatkan mahasiswa untuk melakukan kegiatan yang akan dilakukan. </p>
+        </section>
+
+        <section id="about" class="content-section">
+            <h2>To - Do List </h2>
+            <p class="fade-in">To - Do List adalah sebuah reminder untuk melakukan tugas tugas yang sudah di daftarkan untuk dilakukan dalam tenggat waktu tertentu.</p>
+        </section>
+
+        <section id="projects" class="content-section">
+            <h2>Proyek Saya</h2>
+            <div class="project-grid">
+                <div class="project-card fade-in" data-title="Aplikasi Cuaca" data-description="Aplikasi web dinamis yang menampilkan data cuaca real-time menggunakan API eksternal. Dibangun dengan HTML, CSS, dan Vanilla JavaScript." data-image="https://via.placeholder.com/400x300/4caf50/ffffff?text=Proyek+Cuaca">
+                    <img src="https://via.placeholder.com/400x300/4caf50/ffffff?text=Proyek+Cuaca" alt="Proyek Aplikasi Cuaca">
+                    <h3>Aplikasi Cuaca</h3>
+                </div>
+                <div class="project-card fade-in" data-title="Website E-commerce" data-description="Sebuah prototipe toko online modern dengan halaman produk, keranjang belanja, dan desain yang sepenuhnya responsif." data-image="https://via.placeholder.com/400x300/ff9800/ffffff?text=Proyek+Toko">
+                    <img src="https://via.placeholder.com/400x300/ff9800/ffffff?text=Proyek+Toko" alt="Proyek E-commerce">
+                    <h3>Website E-commerce</h3>
+                </div>
+                <div class="project-card fade-in" data-title="Game Sederhana" data-description="Game tebak angka sederhana yang dibuat untuk melatih logika dasar dan manipulasi DOM dengan JavaScript." data-image="https://via.placeholder.com/400x300/f44336/ffffff?text=Proyek+Game">
+                    <img src="https://via.placeholder.com/400x300/f44336/ffffff?text=Proyek+Game" alt="Proyek Game">
+                    <h3>Game Sederhana</h3>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; Muhammad Naufal Rafi Yasykur, Teknik Komputer 2025, Anggota Aktif IKM FTUI 2025.</p>
+    </footer>
+
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <img id="modal-img" src="" alt="Gambar Proyek">
+            <h2 id="modal-title"></h2>
+            <p id="modal-description"></p>
+        </div>
+    </div>
+
+</body>
+</html>
